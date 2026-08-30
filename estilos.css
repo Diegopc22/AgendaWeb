@@ -1,0 +1,18 @@
+strong  {                  /* selecciona TODOS los <p> */
+  color: #005eff;
+  font-size: 16px;
+}
+p  {                  /* selecciona TODOS los <p> */
+  color: #e100ff;
+  font-size: 16px;
+}
+.tarjeta {            /* por clase: class="tarjeta" */
+  background: #FEF6E8;
+  padding: 16px;
+}
+#titulo {             /* por id: id="titulo" */
+  color: #92400E;
+}
+body {
+  background-color: #c0d8f0; /* Color azul oscuro */
+}
